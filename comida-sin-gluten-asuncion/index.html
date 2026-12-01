@@ -58,7 +58,7 @@ tailwind.config = { theme: { extend: { colors: { brand: { 50:'#fff5f1', 100:'#ff
       "author": { "@type": "Person", "name": "Dra. Norma Liliana Borja" },
       "publisher": { "@type": "Organization", "name": "Caprichos de Lili", "logo": { "@type": "ImageObject", "url": "https://caprichosdelili.com/assets/img/fidein-avatar.jpg" } },
       "datePublished": "2026-05-05",
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-01",
       "inLanguage": "es-PY"
     },
     {
@@ -82,6 +82,7 @@ tailwind.config = { theme: { extend: { colors: { brand: { 50:'#fff5f1', 100:'#ff
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {"@type": "Question", "name": "¿Dónde consigo comida sin gluten cerca de mí en Asunción?", "acceptedAnswer": {"@type": "Answer", "text": "Si estás en Asunción, Lambaré, Luque, Fernando de la Mora o San Lorenzo, la recibís en tu casa. No somos un local al que se va, sino una cocina sin gluten que entrega: el envío lo hace un servicio tercerizado que se paga aparte, según la distancia, y la otra opción es el retiro coordinado por WhatsApp. No es para comer hoy: se pide por WhatsApp, de lunes a viernes de 8:00 a 19:00, con 3 días de anticipación. El pan llega fresco y el resto del Menú, congelado al vacío, para guardar en el freezer."}},
         {"@type": "Question", "name": "¿Hay restaurantes 100% sin gluten en Asunción?", "acceptedAnswer": {"@type": "Answer", "text": "Las opciones de restaurantes 100% sin gluten en Asunción son limitadas. La mayoría son cocinas mixtas con riesgo de contaminación. Caprichos de Lili es una cocina exclusivamente sin gluten."}},
         {"@type": "Question", "name": "¿Aceptan pedidos para eventos sin gluten?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Preparamos el menú sin gluten (y sin lactosa si hace falta) de los invitados celíacos en bodas, quince años, cenas, cumpleaños y reuniones familiares. Coordinamos por WhatsApp con anticipación."}},
         {"@type": "Question", "name": "¿Cuánto tiempo dura la comida congelada al vacío?", "acceptedAnswer": {"@type": "Answer", "text": "Hasta 3 meses en freezer. Descongelala en la heladera y consumila dentro de las 24-48 horas."}},
@@ -173,7 +174,7 @@ tailwind.config = { theme: { extend: { colors: { brand: { 50:'#fff5f1', 100:'#ff
 <section class="max-w-4xl mx-auto px-4 py-16 prose prose-stone prose-lg">
   <h2 class="font-display text-3xl md:text-4xl font-bold">¿Dónde encontrar comida sin gluten en Asunción?</h2>
   <p>Si vivís en <strong>Asunción</strong> y buscás <strong>comida sin gluten</strong> de calidad, las opciones son limitadas. La mayoría de restaurantes y supermercados tienen apenas algunos productos aislados, sin garantía de evitar contaminación cruzada con trigo. Para personas con celiaquía, esto representa un riesgo real para la salud.</p>
-  <p><strong>Caprichos de Lili</strong> nace para resolver ese problema. Somos una cocina <em>100% libre de gluten</em> en Asunción, especializada en comida casera congelada al vacío, lista para que vos solo tengas que calentar y disfrutar. Nuestra propuesta cubre el vacío de viandas, comidas congeladas y delivery sin gluten en la capital paraguaya.</p>
+  <p><strong>Caprichos de Lili</strong> nace para resolver ese problema. Somos una <em>cocina exclusiva sin gluten</em> en Asunción, especializada en comida casera congelada al vacío, lista para que vos solo tengas que calentar y disfrutar. Nuestra propuesta cubre el vacío de viandas, comidas congeladas y delivery sin gluten en la capital paraguaya.</p>
 
   <h2 class="font-display text-3xl md:text-4xl font-bold mt-12">Nuestro menú de comida sin gluten</h2>
   <p>Estos son los productos del <a href="/menu/">Menú</a>, congelados al vacío, salvo el pan, que llega fresco:</p>
@@ -198,7 +199,7 @@ tailwind.config = { theme: { extend: { colors: { brand: { 50:'#fff5f1', 100:'#ff
     <li>🛣️ <strong>Fernando de la Mora</strong></li>
     <li>🎓 <strong>San Lorenzo</strong></li>
   </ul>
-  <p>También podés <strong>pasar a buscar</strong> coordinando previamente. Los pedidos se hacen con 3 días de anticipación para garantizar frescura y elaboración cuidadosa.</p>
+  <p>La otra opción es el <strong>retiro coordinado</strong>, que se acuerda por WhatsApp. Los pedidos se hacen con 3 días de anticipación para garantizar frescura y elaboración cuidadosa.</p>
 
   <h2 class="font-display text-3xl md:text-4xl font-bold mt-12">¿Por qué elegir comida sin gluten profesional?</h2>
   <p>Para personas con <strong>celiaquía</strong>, sensibilidad al gluten o alergia al trigo, comer fuera de casa o comprar productos industriales sin gluten siempre genera incertidumbre. Las preguntas son siempre las mismas: <em>¿realmente está libre de gluten? ¿no hubo contaminación cruzada? ¿es seguro para mi familia?</em></p>
@@ -227,6 +228,7 @@ tailwind.config = { theme: { extend: { colors: { brand: { 50:'#fff5f1', 100:'#ff
   </ol>
 
   <h2 class="font-display text-3xl md:text-4xl font-bold mt-12">Preguntas frecuentes</h2>
+  <details id="cerca-de-mi" class="bg-cream-50 border border-cream-200 rounded-xl p-5 mt-4 cursor-pointer"><summary class="font-semibold">¿Dónde consigo comida sin gluten cerca de mí en Asunción?</summary><p class="mt-3">Si estás en Asunción, Lambaré, Luque, Fernando de la Mora o San Lorenzo, la recibís en tu casa. No somos un local al que se va, sino una cocina sin gluten que entrega: el envío lo hace un servicio tercerizado que se paga aparte, según la distancia, y la otra opción es el retiro coordinado por WhatsApp. No es para comer hoy: se pide por WhatsApp, de lunes a viernes de 8:00 a 19:00, con 3 días de anticipación. El pan llega fresco y el resto del Menú, congelado al vacío, para guardar en el freezer.</p></details>
   <details class="bg-cream-50 border border-cream-200 rounded-xl p-5 mt-4 cursor-pointer"><summary class="font-semibold">¿Hay restaurantes 100% sin gluten en Asunción?</summary><p class="mt-3">Las opciones de restaurantes 100% sin gluten en Asunción son limitadas. La mayoría son cocinas mixtas con riesgo de contaminación. Caprichos de Lili es una cocina exclusivamente sin gluten.</p></details>
   <details class="bg-cream-50 border border-cream-200 rounded-xl p-5 mt-4 cursor-pointer"><summary class="font-semibold">¿Aceptan pedidos para eventos sin gluten?</summary><p class="mt-3">Sí. Preparamos el menú sin gluten (y sin lactosa si hace falta) de los invitados celíacos en bodas, quince años, cenas, cumpleaños y reuniones familiares. Coordinamos por WhatsApp con anticipación. <a href="/eventos-sin-gluten/" class="text-brand-500 font-semibold hover:underline">Ver menú para eventos →</a></p></details>
   <details class="bg-cream-50 border border-cream-200 rounded-xl p-5 mt-4 cursor-pointer"><summary class="font-semibold">¿Cuánto tiempo dura la comida congelada al vacío?</summary><p class="mt-3">Hasta 3 meses en freezer. Descongelala en la heladera y consumila dentro de las 24-48 horas.</p></details>
