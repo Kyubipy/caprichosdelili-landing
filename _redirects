@@ -3,5 +3,6 @@
 /pack-semanal/ /menu/ 301
 /pack-semanal /menu/ 301
 /blog/productos-sin-gluten-por-qu-pagar-ms-en-caprichos-de-lili-no-sobrefacturamos /blog/cuanto-cuesta-comer-sin-gluten-paraguay/ 301
-/actualidad-sin-gluten/tag/* /actualidad-sin-gluten/ 301
+/actualidad-sin-gluten /blog/ 301
+/actualidad-sin-gluten/* /blog/ 301
 /cookies /politica-privacidad/ 301
